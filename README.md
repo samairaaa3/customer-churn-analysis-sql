@@ -25,7 +25,10 @@ entirely using SQL, with findings translated into business-focused insights.
 - Low-balance active customers represent early churn risk
 
 ## Author
-Samaira Samaira  
+<img width="1308" height="696" alt="Screenshot 2026-01-23 at 11 39 55 AM" src="https://github.com/user-attachments/assets/f7df8401-049e-4040-82f8-0c58bed17576" />
+<img width="1310" height="692" alt="Screenshot 2026-01-23 at 11 39 57 AM" src="https://github.com/user-attachments/assets/544e55d7-3106-4ad7-9419-b05451fe5690" />
+<img width="1308" height="722" alt="Screenshot 2026-01-23 at 11 39 51 AM" src="https://github.com/user-attachments/assets/6ca10cea-0b8b-4117-b084-f0a0a231c3e3" />
+Samaira
 Data Science Undergraduate, Simon Fraser University  
 Email: ssa602@sfu.ca
 
